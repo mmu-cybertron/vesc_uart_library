@@ -1,0 +1,16 @@
+../Core/Src/vesc/buffer.c:24:6:buffer_append_int16	1
+../Core/Src/vesc/buffer.c:29:6:buffer_append_uint16	1
+../Core/Src/vesc/buffer.c:34:6:buffer_append_int32	1
+../Core/Src/vesc/buffer.c:41:6:buffer_append_uint32	1
+../Core/Src/vesc/buffer.c:48:6:buffer_append_float16	1
+../Core/Src/vesc/buffer.c:52:6:buffer_append_float32	1
+../Core/Src/vesc/buffer.c:96:6:buffer_append_float32_auto	4
+../Core/Src/vesc/buffer.c:121:9:buffer_get_int16	1
+../Core/Src/vesc/buffer.c:128:10:buffer_get_uint16	1
+../Core/Src/vesc/buffer.c:135:9:buffer_get_int32	1
+../Core/Src/vesc/buffer.c:144:10:buffer_get_uint32	1
+../Core/Src/vesc/buffer.c:153:7:buffer_get_float16	1
+../Core/Src/vesc/buffer.c:157:7:buffer_get_float32	1
+../Core/Src/vesc/buffer.c:161:7:buffer_get_float32_auto	4
+../Core/Src/vesc/buffer.c:182:6:buffer_get_bool	2
+../Core/Src/vesc/buffer.c:197:6:buffer_append_bool	2
